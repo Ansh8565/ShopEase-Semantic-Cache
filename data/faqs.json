@@ -1,0 +1,155 @@
+
+[
+  {
+    "id": "F01",
+    "question": "How can I track my order?",
+    "answer": "Go to My Orders and select Track Order to check your order status."
+  },
+  {
+    "id": "F02",
+    "question": "How long does delivery take?",
+    "answer": "Delivery usually takes 3 to 5 business days."
+  },
+  {
+    "id": "F03",
+    "question": "What is your return policy?",
+    "answer": "Eligible products can be returned within 7 days of delivery."
+  },
+  {
+    "id": "F04",
+    "question": "How can I request a refund?",
+    "answer": "Go to My Orders, select the product, and click Request Refund."
+  },
+  {
+    "id": "F05",
+    "question": "How long does a refund take?",
+    "answer": "Refunds usually take 5 to 7 business days after approval."
+  },
+  {
+    "id": "F06",
+    "question": "Can I cancel my order?",
+    "answer": "You can cancel your order before it is shipped."
+  },
+  {
+    "id": "F07",
+    "question": "Can I change my delivery address?",
+    "answer": "Contact customer support before your order is shipped to request an address change."
+  },
+  {
+    "id": "F08",
+    "question": "What payment methods are accepted?",
+    "answer": "We accept UPI, debit cards, credit cards, and net banking."
+  },
+  {
+    "id": "F09",
+    "question": "Is cash on delivery available?",
+    "answer": "Cash on delivery is available for eligible locations and products."
+  },
+  {
+    "id": "F10",
+    "question": "What should I do if I receive a damaged product?",
+    "answer": "Contact customer support with photos of the damaged product to request a replacement or refund."
+  },
+
+  {
+    "id": "F11",
+    "question": "How can I contact customer support?",
+    "answer": "Go to the Help and Support section to contact our customer support team."
+  },
+  {
+    "id": "F12",
+    "question": "How can I create an account?",
+    "answer": "Click Sign Up and enter your details to create an account."
+  },
+  {
+    "id": "F13",
+    "question": "How can I reset my password?",
+    "answer": "Click Forgot Password on the login page and follow the instructions."
+  },
+  {
+    "id": "F14",
+    "question": "Do you offer free delivery?",
+    "answer": "Free delivery is available on eligible orders."
+  },
+  {
+    "id": "F15",
+    "question": "How can I apply a coupon?",
+    "answer": "Enter your coupon code in the Apply Coupon section during checkout."
+  },
+  {
+    "id": "F16",
+    "question": "Why was my payment declined?",
+    "answer": "Check your payment details and account balance, then try again."
+  },
+  {
+    "id": "F17",
+    "question": "Can I exchange a product?",
+    "answer": "Eligible products can be exchanged within 7 days of delivery."
+  },
+  {
+    "id": "F18",
+    "question": "Where can I download my invoice?",
+    "answer": "Go to My Orders and select Download Invoice."
+  },
+  {
+    "id": "F19",
+    "question": "What happens if delivery fails?",
+    "answer": "The delivery partner may attempt delivery again."
+  },
+  {
+    "id": "F20",
+    "question": "Can I place an order without an account?",
+    "answer": "No, an account is required to place an order on ShopEase."
+  },
+  {
+    "id": "F21",
+    "question": "How can I update my phone number?",
+    "answer": "You can update your phone number in Account Settings."
+  },
+  {
+    "id": "F22",
+    "question": "Do products come with a warranty?",
+    "answer": "Warranty availability depends on the product and its manufacturer."
+  },
+  {
+    "id": "F23",
+    "question": "How can I check product availability?",
+    "answer": "Check the stock availability shown on the product page."
+  },
+  {
+    "id": "F24",
+    "question": "Can I modify my order?",
+    "answer": "You may request order modifications before shipping, subject to availability."
+  },
+  {
+    "id": "F25",
+    "question": "Why is my refund delayed?",
+    "answer": "Refund processing may be delayed by your payment provider."
+  },
+  {
+    "id": "F26",
+    "question": "Are online payments secure?",
+    "answer": "Payments are processed through secure payment gateways."
+  },
+  {
+    "id": "F27",
+    "question": "Can I return an opened product?",
+    "answer": "Opened products can only be returned if they meet the applicable return conditions."
+  },
+  {
+    "id": "F28",
+    "question": "How can I delete my account?",
+    "answer": "Contact customer support to request account deletion."
+  },
+  {
+    "id": "F29",
+    "question": "How can I add products to my wishlist?",
+    "answer": "Click the Wishlist option on a product page to save that product."
+  },
+  {
+    "id": "F30",
+    "question": "What should I do if I receive the wrong product?",
+    "answer": "Contact customer support with your order details and photos of the received product."
+  }
+
+]
